@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="Eggventure" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/Eggventure" prefix_auto="1" extension_auto="1" />
+				<Option working_dir="C:/Program Files (x86)/CodeBlocks/MinGW/bin" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/Eggventure" prefix_auto="1" extension_auto="1" />
+				<Option working_dir="C:/Program Files (x86)/CodeBlocks/MinGW/bin" />
+				<Option object_output="obj/Release/" />
+				<Option type="0" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add directory="C:/Program Files (x86)/CodeBlocks/MinGW/include" />
+		</Compiler>
+		<Linker>
+			<Add library="glut32" />
+			<Add library="opengl32" />
+			<Add library="glu32" />
+			<Add library="winmm" />
+			<Add library="gdi32" />
+			<Add directory="C:/Program Files (x86)/CodeBlocks/MinGW/lib" />
+		</Linker>
+		<Unit filename="All_Variable_Methods.cpp" />
+		<Unit filename="CHar.cpp" />
+		<Unit filename="Cloud.cpp" />
+		<Unit filename="Coin_Generator_Map1.cpp" />
+		<Unit filename="Coin_Silver.cpp" />
+		<Unit filename="Home_screen.cpp" />
+		<Unit filename="Key_Option.cpp" />
+		<Unit filename="Load_Screen.cpp" />
+		<Unit filename="Map1.h" />
+		<Unit filename="Map1_Components.cpp" />
+		<Unit filename="Map1_Screen1.cpp" />
+		<Unit filename="Map1_Screen2.cpp" />
+		<Unit filename="Map1_Screen3.cpp" />
+		<Unit filename="Map1_Screen4.cpp" />
+		<Unit filename="Map1_Start.cpp" />
+		<Unit filename="Map2.h" />
+		<Unit filename="Map2_Components.cpp" />
+		<Unit filename="Map2_Screen1.cpp" />
+		<Unit filename="Map2_Screen2.cpp" />
+		<Unit filename="Map2_Screen3.cpp" />
+		<Unit filename="Map2_Screen4.cpp" />
+		<Unit filename="Map2_Screen5.cpp" />
+		<Unit filename="Map2_Start.cpp" />
+		<Unit filename="Map3.h" />
+		<Unit filename="Map3_Components.cpp" />
+		<Unit filename="Map3_Screen1.cpp" />
+		<Unit filename="Map3_Screen2.cpp" />
+		<Unit filename="Map3_Screen3.cpp" />
+		<Unit filename="Map3_Start.cpp" />
+		<Unit filename="Map4.h" />
+		<Unit filename="Map4_Start.cpp" />
+		<Unit filename="Map_options.cpp" />
+		<Unit filename="Movements.cpp" />
+		<Unit filename="Obstacles.cpp" />
+		<Unit filename="Obstacles.h" />
+		<Unit filename="Start.cpp" />
+		<Unit filename="Start.h" />
+		<Unit filename="Team_Information.cpp" />
+		<Unit filename="main.cpp" />
+		<Extensions>
+			<code_completion />
+			<envvars />
+			<debugger />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>
